@@ -1,0 +1,14 @@
+services:
+  expl-labs:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: expl-labs:latest
+    privileged: true
+    cgroup: private
+    ports:
+      - "8080:8080"
+      - "7000:7000"
+    environment:
+      - RUST_LOG=info
+      - MESA_VK_DEVICE_SELECT=list

@@ -1,0 +1,17 @@
+[package]
+name = "lab06-ebpf-tracer"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+aya.workspace = true
+clap.workspace = true
+crossbeam-channel.workspace = true
+hdrhistogram.workspace = true
+lab06-ebpf-common = { path = "ebpf-common", features = ["user"] }
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tempfile.workspace = true
+tokio.workspace = true

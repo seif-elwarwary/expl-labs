@@ -1,0 +1,55 @@
+[workspace]
+resolver = "2"
+members = [
+    "labs/lab01-bitcask",
+    "labs/lab02-shadow-proxy",
+    "labs/lab03-minirun",
+    "labs/lab04-raft",
+    "labs/lab05-control-plane",
+    "labs/lab06-ebpf-tracer/ebpf-common",
+    "labs/lab06-ebpf-tracer",
+    "labs/lab07-vectorized-sql",
+    "labs/lab08-simd-gpu",
+    "labs/lab09-inference-server",
+]
+exclude = [
+    "labs/lab06-ebpf-tracer/ebpf-probes",
+]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+
+[workspace.dependencies]
+anyhow = "1"
+thiserror = "2"
+bytes = "1"
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+tokio = { version = "1", features = ["full"] }
+hdrhistogram = "7"
+rand = "0.8"
+crc32fast = "1"
+tempfile = "3"
+proptest = "1"
+crossbeam-channel = "0.5"
+rayon = "1"
+wide = "0.7"
+bytemuck = { version = "1", features = ["derive"] }
+comfy-table = "7"
+libc = "0.2"
+nix = { version = "0.29", features = ["fs", "hostname", "ioctl", "mount", "process", "sched", "signal", "term", "user"] }
+seccompiler = "0.5"
+sqlparser = "0.53"
+arrow = { version = "54", default-features = false, features = ["csv", "prettyprint", "ipc"] }
+parquet = { version = "54", default-features = false, features = ["arrow", "snap", "zstd"] }
+rusqlite = { version = "0.33", features = ["bundled"] }
+wgpu = "24"
+pollster = "0.4"
+axum = "0.8"
+async-stream = "0.3"
+futures-util = "0.3"
+reqwest = { version = "0.12", default-features = false, features = ["json", "stream", "rustls-tls"] }
+aya = "0.13"

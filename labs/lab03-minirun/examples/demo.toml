@@ -1,0 +1,13 @@
+name = "demo-isolated"
+cmd = "/bin/sh"
+args = ["-c", "echo HOST=$(hostname) PID=$$ && ls -d /proc/[0-9]* | wc -l"]
+hostname = "minirun-demo"
+memory_max = 16777216
+cpu_max = "50000 100000"
+pids_max = 32
+blocked_syscalls = ["reboot", "mount", "umount2", "ptrace", "kexec_load", "init_module"]
+restart_backoff_ms = 200
+max_restarts = 0
+grace_period_ms = 500
+use_pty = false
+watchdog_interval_ms = 200

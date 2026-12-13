@@ -1,0 +1,14 @@
+[package]
+name = "lab08-simd-gpu"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+bytemuck.workspace = true
+clap.workspace = true
+pollster.workspace = true
+rayon.workspace = true
+serde.workspace = true
+wgpu.workspace = true
+wide.workspace = true
